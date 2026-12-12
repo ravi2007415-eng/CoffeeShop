@@ -90,33 +90,6 @@ CoffeeShop/
 
 ---
 
-## 🚀 Getting Started
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/ravi2007415-eng/CoffeeShop.git
-   cd CoffeeShop
-   ```
-
-2. Start a local static server from the repository root:
-
-   ```bash
-   python -m http.server 8000
-   ```
-
-   *(Or open `index.html` with the VS Code Live Server extension.)*
-
-3. Visit [http://localhost:8000](http://localhost:8000) in your browser.
-
----
-
-## 📸 Screenshots
-
-Screenshots can be placed in [`screenshots/`](screenshots/) and linked here once captured.
-
----
-
 ## 🌐 Live website link
 
 Coffee Blend is deployed on Vercel and available online.
