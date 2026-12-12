@@ -117,9 +117,11 @@ Screenshots can be placed in [`screenshots/`](screenshots/) and linked here once
 
 ---
 
-## 🌐 Deployment
+## 🌐 Live website link
 
-**Status:** Not yet deployed.
+Coffee Blend is deployed on Vercel and available online.
+
+🔗 **Live Website:** [Visit Coffee Blend](https://coffeeblend-khaki.vercel.app/)
 
 Once GitHub Pages is enabled on the `main` branch, the site will be available at `https://ravi2007415-eng.github.io/CoffeeShop/`.
 
