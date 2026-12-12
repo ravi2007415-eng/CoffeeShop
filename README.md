@@ -111,9 +111,3 @@ The current version is a static frontend website. Backend services, database con
 **Ravikumar S** — [GitHub Profile](https://github.com/ravi2007415-eng)
 
 ---
-
-## 📜 Credits & License
-
-- **Original Template:** Based on the **Coffee Blend** free HTML5/Bootstrap template by [Colorlib](https://colorlib.com/wp/template/coffee-blend/) ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)).
-- **Hero Photo:** Dark roasted coffee beans photograph by [Mike Kenneally](https://unsplash.com/photos/0c6688de566e) via Unsplash (Unsplash License).
-- **Existing Notices & License:** Existing HTML footer copyright notices (**Eaz Nexora**) and the repository [LICENSE](LICENSE) (`MIT License, Copyright (c) 2026 Eaz Nexora`) are retained.
