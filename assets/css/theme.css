@@ -240,10 +240,10 @@ a:focus {
 /* Home Hero Section */
 .cb-hero {
   position: relative;
-  min-height: 92vh;
+  min-height: auto;
   display: flex;
   align-items: center;
-  padding: 130px 0 80px;
+  padding: 108px 0 40px;
   background:
     radial-gradient(circle at 75% 45%, rgba(198, 139, 106, 0.16) 0%, rgba(13, 10, 8, 0) 55%),
     var(--bg-primary);
@@ -383,37 +383,87 @@ a:focus {
   }
 }
 
-/* Intro Info Strip & Table Booking */
-.ftco-intro {
-  background: var(--bg-primary);
+/* Contact Strip & Standalone Table Booking */
+.ftco-intro,
+.cb-contact-strip {
+  margin-top: 0 !important;
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-card);
+  padding: 1.5rem 0;
 }
 
-.ftco-intro .wrap .info {
-  background: var(--bg-surface) !important;
-  border-top: 1px solid var(--border-card);
+.cb-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  height: 100%;
+  padding: 0.75rem 1rem;
+  background: var(--bg-card);
+  border: 1px solid var(--border-card);
+  border-radius: 6px;
+}
+
+.cb-contact-item .icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  background: var(--accent-copper-soft);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cb-contact-item .icon span {
+  color: var(--accent-copper) !important;
+  font-size: 1.15rem;
+}
+
+.cb-contact-item h3 {
+  font-size: 0.92rem;
+  margin-bottom: 0.2rem;
+  color: var(--text-heading) !important;
+}
+
+.cb-contact-item p {
+  margin-bottom: 0;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: var(--text-body);
+}
+
+.cb-booking-section {
+  background: var(--bg-primary);
+  padding: 1.75rem 0;
   border-bottom: 1px solid var(--border-card);
 }
 
-.ftco-intro .wrap .info .icon span {
-  color: var(--accent-copper) !important;
+.cb-booking-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 1.75rem 2rem;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
 }
 
-.ftco-intro .wrap .info h3 {
+.cb-booking-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1.1rem;
   color: var(--text-heading) !important;
-  font-size: 1rem;
 }
 
-.ftco-intro .wrap .info p {
-  color: var(--text-body) !important;
+.cb-booking-card .appointment-form .form-group {
+  margin-bottom: 0.85rem;
 }
 
-.ftco-intro .wrap .book {
-  background: var(--bg-card) !important;
-  border-top: 2px solid var(--accent-copper);
+.cb-booking-card .appointment-form .form-control {
+  height: 46px !important;
 }
 
-.ftco-intro .wrap .book h3 {
-  color: var(--text-heading) !important;
+.cb-booking-card .appointment-form textarea.form-control {
+  height: 46px !important;
+  padding-top: 10px;
 }
 
 .appointment-form .form-control {
@@ -690,10 +740,14 @@ a:focus {
 @media (max-width: 991.98px) {
   .cb-hero {
     min-height: auto;
-    padding: 110px 0 64px;
+    padding: 96px 0 32px;
   }
 
   .cb-hero-visual {
-    margin-top: 2.5rem;
+    margin-top: 1.75rem;
+  }
+
+  .cb-booking-card {
+    padding: 1.5rem 1.25rem;
   }
 }
