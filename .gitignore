@@ -1,0 +1,29 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Prepros local config and exports
+prepros.config
+prepros-6.config
+prepros.cfg
+Prepros Export/
+
+# Sass / build caches & dependencies
+.sass-cache/
+node_modules/
+
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Editor / IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
